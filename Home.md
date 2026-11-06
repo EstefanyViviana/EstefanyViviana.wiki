@@ -18,6 +18,8 @@ Study notes, hands-on labs, and technical documentation for networking and cyber
 ![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
 * [[About Linux]]
 * [[Linux Fundamentals]]
+---
+🎓 BOOTCAMPS
 
 
 *Mantenido por [Estefany Castillo](https://github.com/EstefanyViviana)*
