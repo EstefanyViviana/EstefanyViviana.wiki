@@ -15,7 +15,7 @@ Capa 3, Máquinas Virtuales: VM 1, VM 2, VM 3, todas en el mismo hardware físic
 > El procesador debe tener VT-x ó AMD-V activado en el BIOS/UEFI del equipo. 
 
 ## Tipos de Hypervisor
-* Tipo 1 : Bare metal, directo sobre el hardware, como Microsoft Hyper-V, VMWare ESXi, KVM. Usado en centro de datos y servidores\
+* Tipo 1 : Bare metal, directo sobre el hardware, como Microsoft Hyper-V, VMWare ESXi, KVM. Usado en centro de datos y servidores
 * Tipo 2 : Hosted, como un programa sobre Windows, macOS , Linux, como lo son VMwa Workstation, Oracle VirtualBox
 
 > VMware ESXi/Worksation (Tipo 1/ Tipo 2) : ESXi en servidores y workstation es gratis.\
