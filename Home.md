@@ -21,6 +21,8 @@ Study notes, hands-on labs, and technical documentation for networking and cyber
 ---
 🎓 BOOTCAMPS
 * [[Data Center Veeam]]
-* [[Windows Server]]![Windows Server](https://shields.io)
+
+* [[Windows Server]]\
+[![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white)](#)
 ---
 *Mantenido por [Estefany Castillo](https://github.com/EstefanyViviana)*
