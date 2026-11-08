@@ -27,6 +27,14 @@ Capa 3, Máquinas Virtuales: VM 1, VM 2, VM 3, todas en el mismo hardware físic
 ## ¿VM ó Contenerdor?
 |          | Virtual Machine | Container |
 |:--------:| :-------------: | :-------: |
-|SO|Incluye sus propio SO y kernel|Comparte kernel del SO anfitrión|
+|SO|Incluye su propio SO y kernel|Comparte kernel del SO anfitrión|
 |Peso Arranque|Más pesada, tarda en arrancar|Más liviano, arranca rápido|
+
+## Beneficios
+* Menos servidores, energía y espacio. 
+* Aislamiento, un fallo en un MV no afecta el resto.
+* Rápidez, un servidor se crea en minutos.
+* Seguridad, snapshot lo que permite volver atrás si algo sale mal.
+
+
 
