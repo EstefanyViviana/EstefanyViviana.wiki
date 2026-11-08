@@ -25,4 +25,8 @@ Capa 3, Máquinas Virtuales: VM 1, VM 2, VM 3, todas en el mismo hardware físic
 > KVM (Tipo 1) código abierto, integrado a Linux desde el 2007, covierte a linux en hipervisor.
 
 ## ¿VM ó Contenerdor?
+|          | Virtual Machine | Container |
+|:--------:| :-------------: | :-------: |
+|SO|Incluye sus propio SO y kernel|Comparte kernel del SO anfitrión|
+|Peso Arranque|Más pesada, tarda en arrancar|Más liviano, arranca rápido|
 
