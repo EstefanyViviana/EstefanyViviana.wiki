@@ -39,6 +39,13 @@ It measures the transfer of bits across the medium over a given period:
 * Bluetooth
 * NFC
 
+| Technology | Primary Function | Typical Range | Bandwidth / Speed | Primary Frequency | Key Use Cases |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **GPS** | Positioning & Timing | Global (Satellite-to-Earth) | Very Low (Data signals) | $1.57542\text{ GHz}$ ($L1$), $1.2276\text{ GHz}$ ($L2$) | Navigation, asset tracking, geotagging, time synchronization |
+| **Wi-Fi** | Local Area Networking | $30-100\text{ meters}$ | Up to $9.6\text{ Gbps}$ (Wi-Fi 6) | $2.4\text{ GHz}$, $5\text{ GHz}$, $6\text{ GHz}$ | Home/office internet, high-throughput data transfer |
+| **Bluetooth** | Personal Area Networking | $10-100\text{ meters}$ | $1-3\text{ Mbps}$ (Basic/EDR), $2\text{ Mbps}$ (BLE) | $2.4\text{ GHz}$ ISM band | Wireless audio, peripheral connection, IoT sensors |
+| **NFC** | Proximity Communication | $< 10\text{ cm}$ (Touch range) | $106-424\text{ kbps}$ | $13.56\text{ MHz}$ | Contactless payments, tap-to-pair, access control |
+
 # Communications principles
 * Communications protocols: have a method, language, and confirmation
 
