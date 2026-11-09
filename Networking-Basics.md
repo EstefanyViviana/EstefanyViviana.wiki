@@ -47,7 +47,42 @@ It measures the transfer of bits across the medium over a given period:
 | **NFC** | Proximity Communication | $< 10\text{ cm}$ (Touch range) | $106-424\text{ kbps}$ | $13.56\text{ MHz}$ | Contactless payments, tap-to-pair, access control |
 
 # Communications principles
-* Communications protocols: have a method, language, and confirmation
+* Communications protocols: have a method, language, and confirmation. 
+## Protocol characteristics: 
+* Message format: depends on format and channel 
+* Message size: size of pieces of information across the network 
+* Timing: Determinates the speed at which the bits are transmitted across the network. 
+* Encoding: Messages sent across the network are first converted into bits. 
+* Encapsulation: Each message needs to include address information and other information. 
+* Message pattern: This is a confirmation (request/response). 
+
+## Communications Standards
+* Network standards organizations: IEEE, IANA, IETF, ICANN, ITU, TIA. 
+> RFC: Request for Comments. (These types of documents are published by the IETF). 
+
+## Network Communications Models
+* TCP/IP (Network Access, Internet, Transport, Application). 
+* Modelo OSI (Physical, Data Link, Network, Transport, Session, Presentation, Application). 
+
+# Network Media
+## Media types
+* Cooper
+* Fiber - optic
+* Wireless
+
+# The Access Layer
+Each message is encapsulated in a specific format, called a frame, before it is sent over the network. 
+
+>An Ethernet packet begins with a 7-byte preamble and a 1-byte start frame delimiter (SFD) that together synchronize receiver clocks and signal the arrival of the frame. 
+> The Ethernet protocol standards define many aspects, including frame format, frame size, timing, and encoding.  Specifically, the location of the destination and source MAC address. 
+
+
+
+
+
+
+
+
 
 
 
