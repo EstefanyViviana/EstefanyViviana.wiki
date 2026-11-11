@@ -13,8 +13,12 @@ El hypervisor crea un ambiente único para cada instancia de MV, le hace creer a
 
 > Rack de caja de pizza, más largos que anchos. 
 
-Minuto: 01 hora 4 min
+## Comparativa configuración tradicional aplicación vs virtualización. 
 
+<img width="594" height="330" alt="image" src="https://github.com/user-attachments/assets/0c822bf0-b33f-4b4d-b74c-822e4c8abb97" />\
+Tomada de Papo Network
+
+> Local Storage en el host, en el caso de los host para virtualizar. 
 
 
 
