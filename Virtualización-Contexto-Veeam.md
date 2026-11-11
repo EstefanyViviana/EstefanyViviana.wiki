@@ -8,8 +8,12 @@ Solución: La solución es virtualizar los recursos físicos disponibles y el ti
 El hypervisor crea un ambiente único para cada instancia de MV, le hace creer a cada instancia de MV que tienen esos recursos disponibles solo para cada MV. 
 
 ## Tipos de Hypervisor:
-* Tipo 1 : Directo cargado al hardware como: Hyper-v, ESxi. Proxmox, KVM
-* Tipo 2 : Este es cargado sobre el S.O (Windows, Linux) como: Virtual box, vmware, fusion, parallels. 
+* Tipo 1 : Directo cargado al hardware como: Hyper-v, ESxi. Proxmox, KVM. Para features empresariales. 
+* Tipo 2 : Este es cargado sobre el S.O (Windows, Linux) como: Virtual box, vmware, fusion, parallels. Para labs y pruebas. 
+
+> Rack de caja de pizza, más largos que anchos. 
+
+
 
 
 
