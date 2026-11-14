@@ -94,3 +94,11 @@ Tipicamente son S.O y el objetivo es encender el storage y proveer ese almacenam
 * RAID 5: Complementan con paridad, se sacrifica un disco y los demás se reponen ante falla. Pero en el proceso de cambio de disco falle otro y se pierda todo. 
 * RAID 6: Se sacrifican 2 discos para paridad y se obtiene doble redundancia, si uno falla hay otro para tolerar fallas mientras se realiza el cambio. 
 
+
+## Diferencias Claves y similitu
+
+* NAS es un servidor con sistema operativo que comparte sus recuros de almacenamiento a quién se conencte. Usa file storage. 
+* SAN es una conexión directa a una matriz de almacenamiento y puede llegar a utilizar protocolos como ISCSI y FC, usa block storage. 
+
+* Como similitud ambas pueden usuar técnicas de configuración de redundancia y velocidad basadas en la tecnología RAID. 
+
