@@ -85,3 +85,12 @@ Storage Local: Estos son propensos a fallas cuando se colocan directamente al se
 ## NAS: Solución casera, Sinology, QNAP, DROBO
 
 Tipicamente son S.O y el objetivo es encender el storage y proveer ese almacenamiento a todos los dispositivos que quieran consumir almacenamiento. Usan SMB que sirve para folders y archivos en Windows. Algunos soportan RAID. 
+
+> Es un servidor con sistema operativo que presenta almacenamiento. 
+
+## RAID : Técnica redundacia y velocidad. 
+
+* RAID 0: POOL (Ruleta rusa) si se pierde un disco, se pierde todo 
+* RAID 5: Complementan con paridad, se sacrifica un disco y los demás se reponen ante falla. Pero en el proceso de cambio de disco falle otro y se pierda todo. 
+* RAID 6: Se sacrifican 2 discos para paridad y se obtiene doble redundancia, si uno falla hay otro para tolerar fallas mientras se realiza el cambio. 
+
