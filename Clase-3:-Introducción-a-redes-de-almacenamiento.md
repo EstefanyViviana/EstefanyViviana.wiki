@@ -36,6 +36,14 @@ Para conectar el entorno virtualizado con el segmento de servidores físicos ded
 
 ---
 
+## Diagrama de red Data Center
+
+<img 
+  src="https://github.com/user-attachments/assets/4a505e8c-f266-4178-a753-20fb22ce8fb4" 
+  alt="1 Diagrama red básica" 
+  style="max-width: 100%; height: auto;" 
+/>
+
 ## Tabla de Direccionamiento
 
 | Dispositivo | Interfaz | VLAN / Segmento | Dirección IP | Máscara | Gateway | Rol en la Topología |
@@ -61,9 +69,3 @@ Para conectar el entorno virtualizado con el segmento de servidores físicos ded
 * **Port Groups en Virtualización:** Equivalente virtual a los puertos de acceso/VLAN en un conmutador físico para aislar máquinas virtuales[cite: 5].
 * **Subredes `/31` (RFC 3021):** Optimización del espacio de direccionamiento IPv4 en enlaces punto a punto entre enrutadores[cite: 5].
 
-
-<img 
-  src="https://github.com/user-attachments/assets/4a505e8c-f266-4178-a753-20fb22ce8fb4" 
-  alt="1 Diagrama red básica" 
-  style="max-width: 100%; height: auto;" 
-/>
