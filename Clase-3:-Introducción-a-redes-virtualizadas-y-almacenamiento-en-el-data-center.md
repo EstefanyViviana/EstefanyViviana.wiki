@@ -98,7 +98,10 @@ Tipicamente son S.O y el objetivo es encender el storage y proveer ese almacenam
 ## Diferencias Claves y similitu
 
 * NAS es un servidor con sistema operativo que comparte sus recuros de almacenamiento a quién se conencte. Usa file storage. 
+> Se ve como una recurso o carpeta compartida. 
+
 * SAN es una conexión directa a una matriz de almacenamiento y puede llegar a utilizar protocolos como ISCSI y FC, usa block storage. 
+> Se ve com un disco duro directo o únidad local. 
 
 * Como similitud ambas pueden usuar técnicas de configuración de redundancia y velocidad basadas en la tecnología RAID. 
 
