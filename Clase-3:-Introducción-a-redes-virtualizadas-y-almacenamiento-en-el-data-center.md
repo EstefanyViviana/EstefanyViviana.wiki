@@ -69,3 +69,19 @@ Para conectar el entorno virtualizado con el segmento de servidores físicos ded
 * **Port Groups en Virtualización:** Equivalente virtual a los puertos de acceso/VLAN en un conmutador físico para aislar máquinas virtuales.
 * **Subredes `/31` (RFC 3021):** Optimización del espacio de direccionamiento IPv4 en enlaces punto a punto entre enrutadores.
 
+
+
+# Arquitectura de Red de Data Center: Redes de Almacenamiento
+
+Las matrices de almacenamiento a menudo se denominan incorrectamente como SAN.\
+SAN es la red de area de almacenamiento, es la forma en como accedemos a la matriz. 
+
+Storage Local: Estos son propensos a fallas cuando se colocan directamente al server. 
+> Los servidores actualmente no contienen storage local, se desarrollaron las matrices de arreglos de almacenamiento basadas en red (SAN). Podemos hablar de matriz hasta de 50, 70, 100 discos y dependen del proveedor y modelo implementado. Estás matrices son modulares, es decir que podemos agregar más discos.\
+> Beneficios: 1. Proteger el disco y redundancia.\ 2. Mejoramos la utilización, es dedir que no de desperdicia disco.\ 3. Agregar features propias del fábricante para administrar, utilizar  y proteger los datos.\
+> RAID es una tecnología utiizada para redundacia de datos dentro de servidores locales. 
+
+
+## NAS: Solución casera, Sinology, QNAP, DROBO
+
+Tipicamente son S.O y el objetivo es encender el storage y proveer ese almacenamiento a todos los dispositivos que quieran consumir almacenamiento. Usan SMB que sirve para folders y archivos en Windows. Algunos soportan RAID. 
