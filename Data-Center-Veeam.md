@@ -2,4 +2,4 @@
 
 [[Clase 2: Virtualización Contexto Veeam]]
 
-[[Clase 3: Introducción a redes de almacenamiento]]
+[[Clase 3: Introducción a redes virtualizadas y almacenamiento en el data center]]
