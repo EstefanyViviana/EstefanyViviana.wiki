@@ -95,7 +95,7 @@ Tipicamente son S.O y el objetivo es encender el storage y proveer ese almacenam
 * RAID 6: Se sacrifican 2 discos para paridad y se obtiene doble redundancia, si uno falla hay otro para tolerar fallas mientras se realiza el cambio. 
 
 
-## Diferencias Claves y similitu
+## Diferencias Claves y similitud
 
 * NAS es un servidor con sistema operativo que comparte sus recuros de almacenamiento a quién se conencte. Usa file storage. 
 > Se ve como una recurso o carpeta compartida. 
