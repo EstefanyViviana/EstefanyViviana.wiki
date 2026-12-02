@@ -12,7 +12,7 @@ Study notes, hands-on labs, and technical documentation for networking and cyber
 ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=white)
 * [[About CISCO]]
 * [[Networking Basics]]
-* [[CCNA 1 INTRODUCTION TO NETWORK]]
+* [[CCNA 1 Introduction to network]]
 * [[CCST]]
 * [[CCNA Cybersecurity]]
 * [[Data Center Foundations]]
